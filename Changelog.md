@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fix the current and previous weeks in Statistics when the ISO week year differs from the calendar year.
+
 ## 0.10.5
 
 - increase CI node version to 24 to fix build

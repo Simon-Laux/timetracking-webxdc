@@ -30,7 +30,7 @@ import { TaskDistributionPie } from "../components/StatsTaskDistribution";
 export function StatisticsPage() {
   const now = DateTime.now();
   const currentYear = now.year;
-  const currentWeek = now.weekNumber;
+  const lastWeek = now.minus({ weeks: 1 });
   const currentMonth = now.month;
   const navigate = useNavigate();
 
@@ -115,8 +115,11 @@ export function StatisticsPage() {
       </div>
       {timePerDayMode === "week" && (
         <>
-          <WeekView year={currentYear} week_number={currentWeek} />
-          <WeekView year={currentYear} week_number={currentWeek - 1} />
+          <WeekView year={now.weekYear} week_number={now.weekNumber} />
+          <WeekView
+            year={lastWeek.weekYear}
+            week_number={lastWeek.weekNumber}
+          />
         </>
       )}
       {timePerDayMode === "month" && (
