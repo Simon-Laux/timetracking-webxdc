@@ -91,7 +91,7 @@ export function WeekView({
   }, [`${entries.length}`, timeSpan[0], timeSpan[1]]);
 
   const now = DateTime.now();
-  const isCurrentWeek = now.weekNumber === week_number && now.year === year;
+  const isCurrentWeek = now.weekNumber === week_number && now.weekYear === year;
   const caption = `${year} Week ${week_number} ${
     isCurrentWeek ? " (This Week)" : ""
   }`;

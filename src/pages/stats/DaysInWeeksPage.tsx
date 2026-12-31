@@ -29,7 +29,7 @@ export function DaysInWeeksPage() {
         break;
       }
       weeks.push({
-        year: pointer.year,
+        year: pointer.weekYear,
         weekNumber: pointer.weekNumber,
         key: String(pointer.toMillis()),
       });
